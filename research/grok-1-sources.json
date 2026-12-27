@@ -1,0 +1,42 @@
+[
+  {
+    "file": "LICENSE.txt",
+    "url": "https://github.com/xai-org/grok-1/blob/main/LICENSE.txt",
+    "gitBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  {
+    "file": "run.py",
+    "url": "https://github.com/xai-org/grok-1/blob/main/run.py",
+    "gitBlob": "f1e157a4a959ed8dddecabec754d11e1c9fdfb8c"
+  },
+  {
+    "file": "model.py",
+    "url": "https://github.com/xai-org/grok-1/blob/main/model.py",
+    "gitBlob": "87d700d9b5fde6d86dda2883192861195b7312ae"
+  },
+  {
+    "file": "runners.py",
+    "url": "https://github.com/xai-org/grok-1/blob/main/runners.py",
+    "gitBlob": "452c14290f6b7b0be395898748dadce44ffe04c9"
+  },
+  {
+    "file": "checkpoint.py",
+    "url": "https://github.com/xai-org/grok-1/blob/main/checkpoint.py",
+    "gitBlob": "1c6e8785281fff3d9b9d0b062e59b3993228451e"
+  },
+  {
+    "file": "README.md",
+    "url": "https://github.com/xai-org/grok-1/blob/main/README.md",
+    "gitBlob": "f501a07e03a00d3efff10abf1542a86e94918e59"
+  },
+  {
+    "file": "requirements.txt",
+    "url": "https://github.com/xai-org/grok-1/blob/main/requirements.txt",
+    "gitBlob": "a61268713c66e7fca49b8b329552931cc7ceff98"
+  },
+  {
+    "file": "pyproject.toml",
+    "url": "https://github.com/xai-org/grok-1/blob/main/pyproject.toml",
+    "gitBlob": "aa55016ee5c5276727595396fc37b2ee425d2949"
+  }
+]

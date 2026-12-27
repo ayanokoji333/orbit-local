@@ -1,0 +1,18 @@
+{
+  "name": "orbit-local",
+  "description": "Local creator assistant for websites, social drafts and recurring tasks with Ollama.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayanokoji333/orbit-local.git"
+  },
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "check": "node --check public/app.js && node --test"
+  }
+}

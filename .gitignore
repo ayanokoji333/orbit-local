@@ -1,0 +1,17 @@
+.env*
+*.sqlite*
+*.log
+node_modules/
+output/
+.local/
+*.zip
+*.db
+*.db-*
+*.pem
+*.key
+.playwright-cli/
+research/rea.json
+research/structure.json
+__pycache__/
+.DS_Store
+Thumbs.db

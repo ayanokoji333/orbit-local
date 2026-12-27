@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+research/grok-1/** linguist-vendored
+research/sdk-graph.json linguist-generated

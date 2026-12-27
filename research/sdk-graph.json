@@ -1,0 +1,690 @@
+{
+  "tool": "rea-agents@7.2.0",
+  "subject": "@grok/sdk@0.2.17/dist",
+  "sha256": "58f4530914df08115b927db37ec8a1409dc35d7f5324ce4b357252755321413c",
+  "fullAnalysisEvidence": "ev_cfba2cd08c0ebc1799f99b74162e0f6df4711895814cac180ee3ed1c8214b7f2",
+  "statistics": {
+    "relevant_files": 70,
+    "nested_asar_containers": 0,
+    "text_bytes_read": 536967,
+    "invalid_utf8_files": 0,
+    "parsed_javascript_files": 70,
+    "skipped_javascript_files": 0,
+    "visited_ast_nodes": 45340,
+    "findings": 1277,
+    "modules": 0,
+    "parse_failures": 0
+  },
+  "coverage": {
+    "static_sources": {
+      "sources": 70,
+      "unmeasured_sources": 0,
+      "syntax": {
+        "complete": 70,
+        "recovered": 0,
+        "failed": 0,
+        "not-examined": 0
+      },
+      "semantics": {
+        "unknown_sources": 10,
+        "unexamined_sources": 0
+      },
+      "examination": {
+        "complete": 70,
+        "limited": 0,
+        "not-examined": 0
+      },
+      "electron_applicability": {
+        "observed": 0,
+        "unknown": 70
+      }
+    },
+    "application": {
+      "status": "partial",
+      "truncated": false,
+      "omitted_count": null,
+      "limits": []
+    },
+    "semantic": {
+      "status": "unknown",
+      "truncated": false,
+      "omitted_nodes": 0,
+      "omitted_relations": 0,
+      "limits": [],
+      "families": [
+        {
+          "family": "boundary",
+          "status": "partial",
+          "retained_relations": 34,
+          "omitted_relations": 0,
+          "unknown_count": 12
+        },
+        {
+          "family": "call-flow",
+          "status": "partial",
+          "retained_relations": 1056,
+          "omitted_relations": 0,
+          "unknown_count": 1097
+        },
+        {
+          "family": "child-process",
+          "status": "partial",
+          "retained_relations": 0,
+          "omitted_relations": 0,
+          "unknown_count": 0
+        },
+        {
+          "family": "closure",
+          "status": "partial",
+          "retained_relations": 994,
+          "omitted_relations": 0,
+          "unknown_count": 0
+        },
+        {
+          "family": "configuration",
+          "status": "partial",
+          "retained_relations": 0,
+          "omitted_relations": 0,
+          "unknown_count": 0
+        },
+        {
+          "family": "data-flow",
+          "status": "partial",
+          "retained_relations": 9841,
+          "omitted_relations": 0,
+          "unknown_count": 4894
+        },
+        {
+          "family": "event",
+          "status": "partial",
+          "retained_relations": 0,
+          "omitted_relations": 0,
+          "unknown_count": 0
+        },
+        {
+          "family": "object-flow",
+          "status": "partial",
+          "retained_relations": 1128,
+          "omitted_relations": 0,
+          "unknown_count": 1865
+        },
+        {
+          "family": "promise-ownership",
+          "status": "partial",
+          "retained_relations": 176,
+          "omitted_relations": 0,
+          "unknown_count": 132
+        },
+        {
+          "family": "request",
+          "status": "partial",
+          "retained_relations": 0,
+          "omitted_relations": 0,
+          "unknown_count": 0
+        },
+        {
+          "family": "resource-lifecycle",
+          "status": "partial",
+          "retained_relations": 0,
+          "omitted_relations": 0,
+          "unknown_count": 0
+        },
+        {
+          "family": "timer",
+          "status": "partial",
+          "retained_relations": 12,
+          "omitted_relations": 0,
+          "unknown_count": 2
+        }
+      ]
+    },
+    "application_unknowns": 0,
+    "semantic_unknowns": 8002
+  },
+  "structureGraph": "jag_58fd3a0530692c373d3068ab99ebd9989d2332a753771aaad30860f9523a1e5e",
+  "nodes": 89,
+  "edges": 229,
+  "imports": [
+    [
+      "binary.js",
+      "errors.js"
+    ],
+    [
+      "client.d.ts",
+      "resources/account.js"
+    ],
+    [
+      "client.d.ts",
+      "resources/batches.js"
+    ],
+    [
+      "client.d.ts",
+      "resources/files.js"
+    ],
+    [
+      "client.d.ts",
+      "resources/images.js"
+    ],
+    [
+      "client.d.ts",
+      "resources/models.js"
+    ],
+    [
+      "client.d.ts",
+      "resources/responses.js"
+    ],
+    [
+      "client.d.ts",
+      "resources/tokenizer.js"
+    ],
+    [
+      "client.d.ts",
+      "resources/videos.js"
+    ],
+    [
+      "client.d.ts",
+      "resources/voice.js"
+    ],
+    [
+      "client.js",
+      "constants.js"
+    ],
+    [
+      "client.js",
+      "credentials.js"
+    ],
+    [
+      "client.js",
+      "env.js"
+    ],
+    [
+      "client.js",
+      "resources/account.js"
+    ],
+    [
+      "client.js",
+      "resources/batches.js"
+    ],
+    [
+      "client.js",
+      "resources/files.js"
+    ],
+    [
+      "client.js",
+      "resources/images.js"
+    ],
+    [
+      "client.js",
+      "resources/models.js"
+    ],
+    [
+      "client.js",
+      "resources/responses.js"
+    ],
+    [
+      "client.js",
+      "resources/tokenizer.js"
+    ],
+    [
+      "client.js",
+      "resources/videos.js"
+    ],
+    [
+      "client.js",
+      "resources/voice.js"
+    ],
+    [
+      "constants.js",
+      "version.js"
+    ],
+    [
+      "http.d.ts",
+      "constants.js"
+    ],
+    [
+      "http.js",
+      "constants.js"
+    ],
+    [
+      "http.js",
+      "credentials.js"
+    ],
+    [
+      "http.js",
+      "env.js"
+    ],
+    [
+      "http.js",
+      "errors.js"
+    ],
+    [
+      "http.js",
+      "version.js"
+    ],
+    [
+      "index.d.ts",
+      "binary.js"
+    ],
+    [
+      "index.d.ts",
+      "client.js"
+    ],
+    [
+      "index.d.ts",
+      "constants.js"
+    ],
+    [
+      "index.d.ts",
+      "errors.js"
+    ],
+    [
+      "index.d.ts",
+      "generated/voice.js"
+    ],
+    [
+      "index.d.ts",
+      "partial-json.js"
+    ],
+    [
+      "index.d.ts",
+      "porcelain.js"
+    ],
+    [
+      "index.d.ts",
+      "realtime.js"
+    ],
+    [
+      "index.d.ts",
+      "response.js"
+    ],
+    [
+      "index.d.ts",
+      "speech-tags.js"
+    ],
+    [
+      "index.d.ts",
+      "stream.js"
+    ],
+    [
+      "index.d.ts",
+      "version.js"
+    ],
+    [
+      "index.js",
+      "binary.js"
+    ],
+    [
+      "index.js",
+      "client.js"
+    ],
+    [
+      "index.js",
+      "constants.js"
+    ],
+    [
+      "index.js",
+      "errors.js"
+    ],
+    [
+      "index.js",
+      "generated/voice.js"
+    ],
+    [
+      "index.js",
+      "partial-json.js"
+    ],
+    [
+      "index.js",
+      "porcelain.js"
+    ],
+    [
+      "index.js",
+      "realtime.js"
+    ],
+    [
+      "index.js",
+      "response.js"
+    ],
+    [
+      "index.js",
+      "speech-tags.js"
+    ],
+    [
+      "index.js",
+      "stream.js"
+    ],
+    [
+      "index.js",
+      "version.js"
+    ],
+    [
+      "porcelain.js",
+      "constants.js"
+    ],
+    [
+      "porcelain.js",
+      "errors.js"
+    ],
+    [
+      "realtime.d.ts",
+      "errors.js"
+    ],
+    [
+      "realtime.js",
+      "constants.js"
+    ],
+    [
+      "realtime.js",
+      "credentials.js"
+    ],
+    [
+      "realtime.js",
+      "env.js"
+    ],
+    [
+      "realtime.js",
+      "errors.js"
+    ],
+    [
+      "realtime.js",
+      "http.js"
+    ],
+    [
+      "realtime.js",
+      "version.js"
+    ],
+    [
+      "resources/account.js",
+      "errors.js"
+    ],
+    [
+      "resources/account.js",
+      "http.js"
+    ],
+    [
+      "resources/account.js",
+      "resources/shared.js"
+    ],
+    [
+      "resources/batches.d.ts",
+      "pagination.js"
+    ],
+    [
+      "resources/batches.js",
+      "errors.js"
+    ],
+    [
+      "resources/batches.js",
+      "http.js"
+    ],
+    [
+      "resources/batches.js",
+      "pagination.js"
+    ],
+    [
+      "resources/batches.js",
+      "porcelain.js"
+    ],
+    [
+      "resources/batches.js",
+      "resources/shared.js"
+    ],
+    [
+      "resources/files.d.ts",
+      "binary.js"
+    ],
+    [
+      "resources/files.d.ts",
+      "pagination.js"
+    ],
+    [
+      "resources/files.js",
+      "binary.js"
+    ],
+    [
+      "resources/files.js",
+      "errors.js"
+    ],
+    [
+      "resources/files.js",
+      "http.js"
+    ],
+    [
+      "resources/files.js",
+      "pagination.js"
+    ],
+    [
+      "resources/files.js",
+      "resources/shared.js"
+    ],
+    [
+      "resources/images.js",
+      "errors.js"
+    ],
+    [
+      "resources/images.js",
+      "http.js"
+    ],
+    [
+      "resources/images.js",
+      "porcelain.js"
+    ],
+    [
+      "resources/images.js",
+      "resources/shared.js"
+    ],
+    [
+      "resources/images.js",
+      "usage.js"
+    ],
+    [
+      "resources/models.js",
+      "errors.js"
+    ],
+    [
+      "resources/models.js",
+      "http.js"
+    ],
+    [
+      "resources/models.js",
+      "resources/shared.js"
+    ],
+    [
+      "resources/responses.d.ts",
+      "pagination.js"
+    ],
+    [
+      "resources/responses.d.ts",
+      "response.js"
+    ],
+    [
+      "resources/responses.d.ts",
+      "stream.js"
+    ],
+    [
+      "resources/responses.js",
+      "constants.js"
+    ],
+    [
+      "resources/responses.js",
+      "errors.js"
+    ],
+    [
+      "resources/responses.js",
+      "http.js"
+    ],
+    [
+      "resources/responses.js",
+      "pagination.js"
+    ],
+    [
+      "resources/responses.js",
+      "porcelain.js"
+    ],
+    [
+      "resources/responses.js",
+      "resources/shared.js"
+    ],
+    [
+      "resources/responses.js",
+      "response.js"
+    ],
+    [
+      "resources/responses.js",
+      "stream.js"
+    ],
+    [
+      "resources/shared.js",
+      "errors.js"
+    ],
+    [
+      "resources/shared.js",
+      "http.js"
+    ],
+    [
+      "resources/tokenizer.js",
+      "errors.js"
+    ],
+    [
+      "resources/tokenizer.js",
+      "http.js"
+    ],
+    [
+      "resources/tokenizer.js",
+      "resources/shared.js"
+    ],
+    [
+      "resources/videos.js",
+      "errors.js"
+    ],
+    [
+      "resources/videos.js",
+      "http.js"
+    ],
+    [
+      "resources/videos.js",
+      "porcelain.js"
+    ],
+    [
+      "resources/videos.js",
+      "resources/shared.js"
+    ],
+    [
+      "resources/videos.js",
+      "usage.js"
+    ],
+    [
+      "resources/voice.d.ts",
+      "binary.js"
+    ],
+    [
+      "resources/voice.d.ts",
+      "pagination.js"
+    ],
+    [
+      "resources/voice.d.ts",
+      "realtime.js"
+    ],
+    [
+      "resources/voice.js",
+      "binary.js"
+    ],
+    [
+      "resources/voice.js",
+      "errors.js"
+    ],
+    [
+      "resources/voice.js",
+      "http.js"
+    ],
+    [
+      "resources/voice.js",
+      "pagination.js"
+    ],
+    [
+      "resources/voice.js",
+      "porcelain.js"
+    ],
+    [
+      "resources/voice.js",
+      "realtime.js"
+    ],
+    [
+      "resources/voice.js",
+      "resources/shared.js"
+    ],
+    [
+      "response.d.ts",
+      "usage.js"
+    ],
+    [
+      "response.js",
+      "errors.js"
+    ],
+    [
+      "response.js",
+      "porcelain.js"
+    ],
+    [
+      "response.js",
+      "usage.js"
+    ],
+    [
+      "speech-tags.d.ts",
+      "generated/voice.js"
+    ],
+    [
+      "speech-tags.js",
+      "generated/voice.js"
+    ],
+    [
+      "sse.js",
+      "constants.js"
+    ],
+    [
+      "stream.d.ts",
+      "http.js"
+    ],
+    [
+      "stream.d.ts",
+      "response.js"
+    ],
+    [
+      "stream.js",
+      "constants.js"
+    ],
+    [
+      "stream.js",
+      "errors.js"
+    ],
+    [
+      "stream.js",
+      "http.js"
+    ],
+    [
+      "stream.js",
+      "partial-json.js"
+    ],
+    [
+      "stream.js",
+      "porcelain.js"
+    ],
+    [
+      "stream.js",
+      "response.js"
+    ],
+    [
+      "stream.js",
+      "sse.js"
+    ]
+  ],
+  "limitations": [
+    "CommonJS and ESM binding relationships were recovered from inert syntax and resolved only within the inventoried artifact container.",
+    "Graph coverage is incomplete; unavailable facts remain explicit and must not be read as absence.",
+    "JavaScript and HTML were parsed as inert text; bundle bootstrap code was never executed.",
+    "Semantic analysis was not requested (semantic_analysis: structure-only): no semantic IR, semantic graph or semantic traces were produced. Request semantic_analysis: complete for selected sources to obtain them.",
+    "Static imports, entrypoints, workers, endpoints, and storage relationships do not prove runtime execution.",
+    "Static paths and relationships may remain unresolved when expressions are dynamic or obfuscated.",
+    "Webpack/Rspack factories were recovered from AST literals; REA did not invoke push handlers or bundle bootstrap code."
+  ]
+}
